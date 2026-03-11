@@ -14,5 +14,6 @@ Unlike standard texturing, Angora Shader instances actual "physical" brush strok
 * [[Installation Guide]] - How to set up the plugin.
 * [[Getting Started]] - Your first steps with Angora.
 * [[Shader & Modifier Parameters]] - Deep dive into customization.
+* [[Customization]] - Adding Custom Brushes.
 * [[Troubleshooting]] - Solutions for common issues.
 * [[License]] - Legal information (Angora-NC-MN).
