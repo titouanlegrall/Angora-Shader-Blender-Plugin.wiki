@@ -1,23 +1,19 @@
-Your First Angora Render
-Select an Object: Click on any Mesh in your 3D Viewport.
+# Getting Started 🚀
 
-Open the Sidebar: Press N to open the sidebar and click the Angora tab.
+### Your First Application
+1.  **Select a Mesh:** Click on any object in the 3D Viewport.
+2.  **Open Sidebar:** Press `N` to open the sidebar and select the **Angora** tab.
+3.  **Apply:** Click the **"Apply Angora Shader"** button. 
+    * *The plugin will automatically generate the Geometry Nodes modifier and assign the correct material.*
+4.  **Visualize:** Switch your viewport shading to **Material Preview** or **Rendered** mode.
 
-Initialize: Click the Apply Angora Shader button. This will automatically:
 
-Create a new Geometry Nodes modifier.
 
-Assign the Angora Material.
+### Selecting Brushes
+The **Brush Texture Preview** grid allows you to change the artistic style of your strokes instantly. Simply click an icon in the grid, and the strokes on your model will update in real-time.
 
-Set up the brush scattering system.
-
-Choose a Style: Click an icon in the Brush Texture Preview grid to change the shape of the strokes.
-
-Geometry Node Settings
-Once applied, look at the Modifier Properties tab:
-
-Density: Controls how many brush strokes are scattered.
-
-Size X/Y: Adjusts the scale of individual strokes.
-
-Rotate By: Use this to add random variation to the stroke directions.
+### Geometry Node Settings
+Look at the **Modifier Properties** tab (wrench icon) to fine-tune the scattering:
+* **Density:** Increase for a thick oil-painting look, decrease for a sparse sketch style.
+* **Size X/Y:** Adjust the dimensions of individual strokes.
+* **Rotate By:** Add random rotation to break the uniformity of the pattern.
