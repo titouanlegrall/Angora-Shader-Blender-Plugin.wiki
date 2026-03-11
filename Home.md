@@ -1,16 +1,23 @@
-Welcome to the Angora Shader Wiki
+Voici l'intégralité du Wiki pour ton plugin Angora Shader, structuré en format Markdown. Tu peux copier-coller chaque section dans les pages correspondantes de l'onglet "Wiki" de ton dépôt GitHub.
 
-Angora Shader is a professional-grade NPR (Non-Photorealistic Rendering) toolkit for Blender 5.0.0. It allows artists to achieve a high-end "painterly" look by combining Geometry Nodes scattering with a custom-built Toon Shader.
+Page 1: Home (Accueil)
+Markdown
 
-🧩 Core Concept
-Instead of just applying a flat texture, Angora Shader instances actual "brush stroke" geometry across your mesh. This creates physical volume and texture that reacts dynamically to your scene's lighting and camera movement.
+# Welcome to the Angora Shader Wiki 🎨
 
-Quick Links:
+**Angora Shader** is a high-end NPR (Non-Photorealistic Rendering) toolkit designed for **Blender 5.0.0**. It allows artists to transform any 3D mesh into a living, textured painting using a combination of Geometry Nodes and a custom-built Toon Shader.
 
-[[Installation Guide]]
 
-[[Getting Started]]
 
-[[Shader Parameters]]
+### 🧩 The Concept
+Unlike standard texturing, Angora Shader instances actual "physical" brush strokes across your mesh. These strokes:
+* React dynamically to your scene's lighting.
+* Orient themselves based on the camera's perspective.
+* Maintain a consistent "painterly" density regardless of object scale.
 
-[[Troubleshooting]]
+### 📖 Navigation
+* [[Installation Guide]] - How to set up the plugin.
+* [[Getting Started]] - Your first steps with Angora.
+* [[Shader & Modifier Parameters]] - Deep dive into customization.
+* [[Troubleshooting]] - Solutions for common issues.
+* [[License]] - Legal information (Angora-NC-MN).
