@@ -1,17 +1,14 @@
-Prerequisites
-Blender Version: 5.0.0 or higher.
+# Installation Guide 📥
 
-Render Engine: EEVEE Next (Optimized) or Cycles.
+### Prerequisites
+* **Blender Version:** 5.0.0 or higher.
+* **Render Engine:** Optimized for **EEVEE Next**. Works with Cycles (with minor limitations on certain NPR effects).
 
-Standard Installation
-Download: Get the latest .zip release from the [Releases](https://www.google.com/search?q=https://github.com/your-repo/angora-shader/releases&authuser=1) tab.
+### Standard Installation
+1.  Download the latest `AngoraShader_v0.0.1.zip` from the [Releases](https://github.com/your-repo/releases) page.
+2.  In Blender, navigate to `Edit > Preferences > Add-ons`.
+3.  Click the **Install...** button and select the downloaded `.zip` file.
+4.  Search for **"Angora Shader"** in the list and check the box to enable it.
 
-Install: Open Blender, go to Edit > Preferences > Add-ons > Install....
-
-Locate: Select the AngoraShader_v0.0.1.zip file.
-
-Enable: Check the box next to Object: Angora Shader.
-
-[!IMPORTANT]
-
-Ensure the assets folder remains inside the add-on directory. The plugin relies on these image files to generate the brush previews.
+> [!CAUTION]
+> **Important:** Do not rename the `assets` folder inside the add-on directory. The plugin requires this specific folder to load the brush previews in the UI.
